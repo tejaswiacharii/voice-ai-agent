@@ -1,0 +1,15 @@
+Service timings: We work Monday to Saturday, 9:00 AM to 6:00 PM. We are closed on Sunday.
+
+Visit slots: Technician visits start at 9:00 AM, 11:00 AM, 2:00 PM or 4:00 PM.
+
+Inspection charge: The home inspection charge is Rs. 300. It is adjusted in the bill if the repair is done.
+
+Washing machine repair price: Drain pump replacement costs Rs. 1200. Belt replacement costs Rs. 600.
+
+Refrigerator repair price: Thermostat replacement costs Rs. 900. Gas refilling costs Rs. 2500.
+
+Air conditioner repair price: AC general service costs Rs. 500. Capacitor replacement costs Rs. 700.
+
+Cancellation: A visit can be cancelled or rescheduled free of charge by calling before the visit.
+
+Safety: If you notice a burning smell, smoke or sparks, switch off the power if it is safe to do so and do not use the appliance.

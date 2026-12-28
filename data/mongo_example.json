@@ -1,0 +1,22 @@
+{
+  "_id": {
+    "$oid": "6b30af598f68118ca4c04398"
+  },
+  "call_id": "DEMO-002",
+  "created_at": {
+    "$date": "2026-12-27T06:25:29.502Z"
+  },
+  "customer_id": "C002",
+  "decision": "urgent_human_handoff",
+  "handoff_reason": "Safety-critical appliance issue reported.",
+  "human_handoff": true,
+  "intent": "confirm",
+  "messages": [
+    "Customer selected confirmation.",
+    "Sent to human review: Safety-critical appliance issue reported."
+  ],
+  "reason": "Safety risk requires immediate human review.",
+  "updated_at": {
+    "$date": "2026-12-27T06:25:29.508Z"
+  }
+}
